@@ -1,0 +1,26 @@
+*{
+    background-color: aquamarine;
+}
+
+nav li{
+    list-style: none;
+    display: inline;
+    margin: 20px ;
+    
+}
+
+nav li a {
+    text-decoration: none;
+    padding: 8px;
+    
+}
+
+nav li a:hover{
+    background-color: brown;
+    color: aqua;
+}
+footer{
+    text-align: center;
+    color: brown;
+    font-weight: bold;
+}

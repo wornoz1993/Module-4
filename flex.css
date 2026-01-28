@@ -1,0 +1,60 @@
+*{
+    background-color: azure;
+}
+/*
+nav li a {
+    text-decoration: none;
+    padding: 8px;
+    font-weight: bold;
+    font-size:20px;
+}
+nav li {
+    list-style: none;
+    display:inline;
+    margin: 20px;
+    justify-items: center;
+    justify-content: space-between;
+}
+nav li a:hover{
+    background-color: brown;
+    color: aqua;
+}*/
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.container div{
+    border: 2px solid red ;
+    height: 100px;
+    width: 200px;
+    font-size: 2rem;
+}
+
+.box{
+    border: 2px solid green;
+    height: 50px;
+    width: 80px;
+    font-size: 25px;
+}
+.box-container{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+
+.user{
+    border: 2px solid blue;
+    width:80px;
+    height:80px;
+    background-color: aqua;
+}
+.user-container{
+    display: flex;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}

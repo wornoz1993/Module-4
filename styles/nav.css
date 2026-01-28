@@ -1,0 +1,40 @@
+/*nav ul{
+    display: flex;
+    
+}
+nav li{
+    list-style: none;
+    margin:10px;
+    
+}
+nav li a{
+    text-decoration: none;
+    padding: 5px;
+}
+
+nav li a:hover{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}*/
+
+nav ul{
+    display: flex;
+}
+
+nav li{
+    list-style: none;
+    margin: 10px ;
+    
+}
+
+nav li a {
+    text-decoration: none;
+    padding: 10px;
+    
+}
+
+nav li a:hover{
+    background-color: brown;
+    color: aqua;
+}
